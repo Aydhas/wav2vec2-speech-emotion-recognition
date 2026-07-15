@@ -1,3 +1,7 @@
+## Pretrained Checkpoint
+Download the fine-tuned Wav2Vec2-SER checkpoint [here](https://drive.google.com/file/d/1GHry5sxMOTHVKBDHCYXR5h92E3t8H2Fu/view?usp=sharing). 
+Unpack this zip file into `checkpoints/wav2vec2_ser/best_model/` to run inference.
+
 # Speech Emotion Recognition (SER) — Wav2Vec 2.0 Fine-tuning
 
 Speaker-independent 7-class emotion classification on RAVDESS.
